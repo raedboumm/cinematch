@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.local
+android/
+ios/
+.vscode/
+.idea/
+*.log
+.DS_Store
+install-log.txt
+build-log.txt
+env.txt

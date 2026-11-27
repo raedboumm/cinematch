@@ -1,0 +1,101 @@
+/* ==========================================================================
+   CinéMatch theme — dark cinema (purple / magenta / gold)
+   ========================================================================== */
+
+:root {
+  --ion-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --ion-color-primary: #a855f7;
+  --ion-color-primary-rgb: 168, 85, 247;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #9449d9;
+  --ion-color-primary-tint: #b166f8;
+
+  --ion-color-secondary: #d946ef;
+  --ion-color-secondary-rgb: 217, 70, 239;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #bf3ed2;
+  --ion-color-secondary-tint: #dd59f1;
+
+  --ion-color-tertiary: #f5b942;
+  --ion-color-tertiary-rgb: 245, 185, 66;
+  --ion-color-tertiary-contrast: #1a1033;
+  --ion-color-tertiary-contrast-rgb: 26, 16, 51;
+  --ion-color-tertiary-shade: #d8a33a;
+  --ion-color-tertiary-tint: #f6c055;
+
+  /* CinéMatch tokens (dark default) */
+  --cm-bg: #0b0614;
+  --cm-bg-rgb: 11, 6, 20;
+  --cm-text: #f5f0ff;
+  --cm-muted: #a99bc4;
+  --cm-glass: rgba(255, 255, 255, 0.06);
+  --cm-glass-strong: rgba(26, 14, 46, 0.82);
+  --cm-card-solid: #1a1030;
+  --cm-border: rgba(255, 255, 255, 0.1);
+  --cm-header-bg: rgba(11, 6, 20, 0.62);
+  --cm-chip-bg: rgba(168, 85, 247, 0.18);
+  --cm-chip-text: #ead7ff;
+  --cm-accent: linear-gradient(135deg, #7c3aed, #d946ef);
+  --cm-gold: #f5b942;
+  --cm-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.9);
+}
+
+html[dir='rtl'] {
+  --ion-font-family: 'Cairo', 'Outfit', system-ui, sans-serif;
+}
+
+/* Ionic dark palette overrides (same selectors as palettes/dark.class.css, loaded after it) */
+:root.ion-palette-dark,
+:root.ion-palette-dark.ios body,
+:root.ion-palette-dark.md body {
+  --ion-background-color: #0b0614;
+  --ion-background-color-rgb: 11, 6, 20;
+  --ion-text-color: #f5f0ff;
+  --ion-text-color-rgb: 245, 240, 255;
+  --ion-toolbar-background: transparent;
+  --ion-tab-bar-background: rgba(15, 8, 28, 0.78);
+  --ion-item-background: transparent;
+  --ion-card-background: #1a1030;
+  --ion-border-color: rgba(255, 255, 255, 0.08);
+  --ion-color-step-50: #160d26;
+  --ion-color-step-100: #1d1331;
+  --ion-color-step-150: #25193c;
+  --ion-color-step-200: #2c1f47;
+  --ion-color-step-250: #342552;
+  --ion-color-step-300: #3c2c5d;
+  --ion-color-step-350: #4a3a6a;
+  --ion-color-step-400: #5a4a78;
+  --ion-color-step-600: #8f81a8;
+  --ion-color-step-850: #ddd3ee;
+}
+
+/* Light theme */
+:root.cm-light {
+  --cm-bg: #f6f2fb;
+  --cm-bg-rgb: 246, 242, 251;
+  --cm-text: #1a1033;
+  --cm-muted: #6b5a85;
+  --cm-glass: rgba(255, 255, 255, 0.72);
+  --cm-glass-strong: rgba(255, 255, 255, 0.92);
+  --cm-card-solid: #ffffff;
+  --cm-border: rgba(76, 29, 149, 0.12);
+  --cm-header-bg: rgba(246, 242, 251, 0.75);
+  --cm-chip-bg: rgba(124, 58, 237, 0.12);
+  --cm-chip-text: #5b21b6;
+  --cm-shadow: 0 18px 40px -20px rgba(76, 29, 149, 0.45);
+}
+
+:root.cm-light,
+:root.cm-light.ios body,
+:root.cm-light.md body {
+  --ion-background-color: #f6f2fb;
+  --ion-background-color-rgb: 246, 242, 251;
+  --ion-text-color: #1a1033;
+  --ion-text-color-rgb: 26, 16, 51;
+  --ion-toolbar-background: transparent;
+  --ion-tab-bar-background: rgba(255, 255, 255, 0.8);
+  --ion-item-background: transparent;
+}
